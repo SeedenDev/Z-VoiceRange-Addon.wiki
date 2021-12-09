@@ -13,14 +13,14 @@ Cette langue se retrouve sous le nom de "forcedLang" tout simplement.
 
 - Pour configurer toutes ces options, deux solutions s'offrent à vous : modifier directement le fichier json OU utiliser la commande en jeu /voicerange.
 La commande /voicerange est très complète et permet de modifier tout ce qui est possible de faire à la main dans le fichier, ainsi qu'à avoir un aperçu des SpeakModes mais aussi reload la config (en cas de modification du json directement) ou de sauvegarder les changements faits avec la commande dans le json (ce serait bête de les perdre).
-\> Chaque changement fait avec la commande ne se modifie pas dans le fichier directement, il faudra absolument sauvegarder avec ``/voicerange save``.
-\> Cependant si vous réalisez les changements dans le fichier lui-même, vous pouvez soit redémarrer votre serveur ou rapidement utiliser ``/voicerange rlconfig``.
-\> Pour avoir la liste de tous les SpeakModes ainsi que leurs caractéristiques (distance+traductions) tapez ``/voicerange speakmodes``.
-\> Pour avoir l'aperçu uniquement d'un SpeakMode, tapez ``/voicerange speakmode SpeakModeKey`` : SpeakModeKey est la clé du SpeakMode (:exploding_head:), dans le json il correspond au (pour la config par défaut) nom anglais du SpeakMode en MAJUSCULE.
-\> Pour modifier un SpeakMode, il "suffit" de rajouter un couple <clé:valeur> après le SpeakModeKey, les options étant nombreuses je vous invite à utiliser l'aide intégrée et plus tard le Wiki (ce sera plus clair et plus lisible qu'un chat Minecraft).
-\> Certaines options n'étant pas affiliées à un SpeakMode, elles se modifient avec la commande ``/voicerange config <configKey> [configValue]``.
+    - Chaque changement fait avec la commande ne se modifie pas dans le fichier directement, il faudra absolument sauvegarder avec ``/voicerange save``.
+    - Cependant si vous réalisez les changements dans le fichier lui-même, vous pouvez soit redémarrer votre serveur ou rapidement utiliser ``/voicerange rlconfig``.
+    - Pour avoir la liste de tous les SpeakModes ainsi que leurs caractéristiques (distance+traductions) tapez ``/voicerange speakmodes``.
+    - Pour avoir l'aperçu uniquement d'un SpeakMode, tapez ``/voicerange speakmode SpeakModeKey`` : SpeakModeKey est la clé du SpeakMode (:exploding_head:), dans le json il correspond au (pour la config par défaut) nom anglais du SpeakMode en MAJUSCULE.
+    - Pour modifier un SpeakMode, il "suffit" de rajouter un couple <clé:valeur> après le SpeakModeKey, les options étant nombreuses je vous invite à utiliser l'aide intégrée et plus tard le Wiki (ce sera plus clair et plus lisible qu'un chat Minecraft).
+    - Certaines options n'étant pas affiliées à un SpeakMode, elles se modifient avec la commande ``/voicerange config <configKey> [configValue]``.
 Elles permettent de modifier le "defaultSpeakMode", le "translateType" ainsi que le "forcedLang". Sans configValue, elle permet de voir la valeur actuelle du configKey.
-\> Pour avoir la liste des arguments de la commande + leur explication, tapez ``/voicerange help [arg]`` avec [arg] un des arguments ci-dessus (pour avoir ses détails éventuellement si il en a).
+    - Pour avoir la liste des arguments de la commande + leur explication, tapez ``/voicerange help [arg]`` avec [arg] un des arguments ci-dessus (pour avoir ses détails éventuellement si il en a).
 
 N'hésitez pas à faire **vos retours** et **poser vos questions** ici-même.
 Une page "Discussions" est disponible pour que vous puissiez communiquer au sujet du mod, donner des idées, etc..
